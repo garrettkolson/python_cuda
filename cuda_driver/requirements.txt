@@ -1,0 +1,23 @@
+# Requirements for CUDA Driver Python Package
+
+# Core dependencies
+setuptools>=40.8.0
+wheel>=0.33.1
+
+# Development dependencies
+pytest>=5.0.0
+black>=19.0.0
+flake8>=3.7.0
+
+# CUDA-related dependencies (for reference)
+# Note: Actual CUDA driver bindings would require:
+# - pycuda (for Python bindings)
+# - Numba (for JIT compilation)
+# - ctypes (for FFI bindings)
+
+# Runtime dependencies
+numpy>=1.18.0
+
+# Documentation
+sphinx>=3.0.0
+sphinx-rtd-theme>=0.4.0
